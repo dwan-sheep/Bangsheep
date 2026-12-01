@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:03,000
+I think the experiment failed again.
+
+2
+00:00:03,000 --> 00:00:06,000
+Maybe the hypothesis was wrong from the start.
+
+3
+00:00:06,000 --> 00:00:09,000
+We should check the calculations one more time.
+
+4
+00:00:09,000 --> 00:00:12,000
+Don't worry, we have plenty of time tonight.
+
+5
+00:00:12,000 --> 00:00:15,000
+Actually, I have to meet my roommate at the cafeteria.
+
+6
+00:00:15,000 --> 00:00:18,000
+He is a brilliant physicist who studies quantum theory.
